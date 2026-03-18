@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Agenda</title>
+
+<link rel="stylesheet" href="CSS3/Proyecto.css">
+<link rel="shortcut icon" href="IMG/logo redondo.png" type="image/x-icon">
+<script src="./JS/Proyecto.js" defer></script>
+
+
+
+</head>
+<body>
+
+<div class="p_formulario">
+
+<form id="formReserva" class="reserva-container">
+
+  <input type="text" id="inputNombre" placeholder="Nombre completo" required>
+  <input type="tel" id="inputWhatsapp" placeholder="WhatsApp" required>
+
+  <!-- DROPDOWN CUSTOM -->
+  <div class="dropdown" id="dropdown">
+    <button type="button" class="dropdown-btn" id="dropdownBtn">
+      Selecciona tu clase
+    </button>
+
+    <div class="dropdown-content">
+      <div>Salsa caleña fundamentos</div>
+      <div>Salsa caleña básico</div>
+      <div>Salsa caleña intermedio</div>
+      <div>Salsa caleña avanzado</div>
+      <div>Estilo femenino avanzado</div>
+      <div>Grupo de bailadores</div>
+    </div>
+
+    <input type="hidden" id="nombreBaile" value="">
+  </div>
+
+  <input type="date" id="inputFecha" required>
+
+  <select id="inputHora" required>
+    <option value="">-- Elige una hora --</option>
+    <option value="9:00 am">9:00 am</option>
+    <option value="10:00 am">10:00 am</option>
+    <option value="11:00 am">11:00 am</option>
+    <option value="12:00 pm">12:00 pm</option>
+    <option value="2:00 pm">2:00 pm</option>
+    <option value="3:00 pm">3:00 pm</option>
+  </select>
+
+  <button class="enviar" type="submit">Enviar Reserva</button>
+
+</form>
+
+<div class="tarifa">
+  <img src="IMG/tarifas.png" alt="">
+</div>
+
+</div>
+
+
+
+</body>
+</html>
